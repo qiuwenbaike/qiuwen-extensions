@@ -547,3 +547,7 @@
 	path = ReadingLists
 	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-ReadingLists
 	branch = REL1_43
+[submodule "ParserMigration"]
+	path = ParserMigration
+	url = https://git.qiuwen.net.cn/Qiuwen/mediawiki-extensions-ParserMigration
+	branch = REL1_43

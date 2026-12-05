@@ -3,11 +3,6 @@
 	path = AWS
 	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-AWS
 
-# QUESTION: We're using which Matomo now?
-[submodule "Matomo"]
-	path = Matomo
-	url = https://git.qiuwen.net.cn/Fork/mediawiki-extensions-Matomo
-
 [submodule "MatomoNew"]
 	path = MatomoNew
 	url = https://git.qiuwen.net.cn/Fork/mediawiki-extensions-MatomoNew
@@ -52,6 +47,7 @@
 [submodule "Gadgets"]
 	path = Gadgets
 	url = https://git.qiuwen.net.cn/Fork/mediawiki-extensions-Gadgets
+	branch = REL1_47
 
 [submodule "MyVariables"]
 	path = MyVariables

@@ -59,7 +59,6 @@ cd LoginNotify; composer update --no-dev; cd ..; sleep 1;
 cd MassEditRegex; composer update --no-dev; cd ..; sleep 1;
 cd MassMessage; composer update --no-dev; cd ..; sleep 1;
 cd Math; composer update --no-dev; cd ..; sleep 1;
-cd Matomo; composer update --no-dev; cd ..; sleep 1;
 cd MatomoNew; composer update --no-dev; cd ..; sleep 1;
 cd MediaSearch; composer update --no-dev; cd ..; sleep 1;
 cd MediaUploader; composer update --no-dev; cd ..; sleep 1;

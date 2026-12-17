@@ -387,11 +387,6 @@
 	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-UserMerge
 	branch = REL1_43
 
-[submodule "wikihiero"]
-	path = wikihiero
-	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-wikihiero
-	branch = REL1_43
-
 [submodule "RevisionSlider"]
 	path = RevisionSlider
 	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-RevisionSlider
@@ -566,4 +561,8 @@
 [submodule "PluggableAuth"]
 	path = PluggableAuth
 	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-PluggableAuth
+	branch = REL1_43
+[submodule "wikihiero"]
+	path = wikihiero
+	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-wikihiero
 	branch = REL1_43
